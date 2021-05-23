@@ -1,4 +1,4 @@
-Welcome to the PayoneerTask wiki!
+Welcome to the online payment methods wiki!
 The purpose of this project is to showcase how we can display the list of various payment methods provided by serving platforms during the checkout flow. All the various errors the users might encounter when attempting to display the list should be handled properly.
 
 ## Technology stack
